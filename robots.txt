@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miworldptyltd.github.io/miworld-construction/sitemap.xml
